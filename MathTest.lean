@@ -1,1 +1,2 @@
 import MathTest.Basic
+import MathTest.Sequences.exists_sequence_with_affine_hits
